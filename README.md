@@ -20,9 +20,9 @@ A 2D Flappy Bird-style game developed using **Unity 6 and C#** as a personal gam
 
 ## 📸 Gameplay Screenshots
 
-![GamePlay-Start](Screenshots/GamePlay-Start.png)
-![Gameplay & Score](Screenshots/Gameplay.png)
-![Game_Over](Screenshots/Game_Over.png)
+![GamePlay-Start](Screenshots/GamePlay-Start.PNG)
+![Gameplay & Score](Screenshots/Gameplay.PNG)
+![Game_Over](Screenshots/Game_Over.PNG)
 
 ## 🚀 How to Run
 
